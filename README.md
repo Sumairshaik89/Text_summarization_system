@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Multi-Input NLP Text Summarization System
 
 **A Complete, Working, Production-Quality Academic Project for 5th-Semester Natural Language Processing (NLP).**
@@ -114,3 +115,6 @@ pytest backend/tests -v
 - **[API_DOCUMENTATION.md](file:///NLP/API_DOCUMENTATION.md):** Complete REST API specification with sample requests/responses.
 - **[VIVA_QUESTIONS.md](file:///NLP/VIVA_QUESTIONS.md):** Comprehensive academic viva questions & answers.
 - **[DEMO_GUIDE.md](file:///NLP/DEMO_GUIDE.md):** Step-by-step presentation and demo walkthrough.
+=======
+# Text_summarization_system
+>>>>>>> cf7520bdae6ae534d9c90503d7bb478855f1c535
